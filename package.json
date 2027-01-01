@@ -56,7 +56,7 @@
     "mobile"
   ],
   "dependencies": {
-    "@aws-sdk/client-translate": "3.1179.0",
+    "@aws-sdk/client-translate": "3.1198.0",
     "@anthropic-ai/sdk": "^1.14.0",
     "@babel/generator": "^7.29.1",
     "@babel/parser": "^7.29.9",
